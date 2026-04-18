@@ -65,13 +65,13 @@ DB_HOST=localhost
 ### 4. Run the Project
 
 ```bash
-npm start
+
 ```
 
 For development:
 
 ```bash
-npm run dev
+node app.js
 ```
 
 ---
@@ -111,12 +111,8 @@ social-media-platform/
 
 ## Future Improvements
 
-* User Authentication (Login/Register)
-* Likes & Reactions
-* Delete/Edit Posts
-* Profile Pages
-* Real-time Chat
-* Notifications
+*create post
+*write comment
 
 ---
 
